@@ -1,0 +1,9 @@
+# Entorno virtual - cada developer tiene el suyo
+venv/
+
+# Bytecode compilado de Python - se regenera solo
+__pycache__/
+*.pyc
+
+# Archivos del sistema
+.DS_Store
